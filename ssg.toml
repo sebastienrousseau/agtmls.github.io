@@ -1,0 +1,16 @@
+# SPDX-FileCopyrightText: 2026 Sebastien Rousseau
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+# Site configuration for agtmls.com, built with `make build`.
+# Layouts in _layouts/ come from themes/opensource in ssg-themes.github.io
+# (`make theme-sync`); brand, links, navigation and interface labels live in
+# chrome/chrome.toml and are synced into front matter by scripts/sync-chrome.py.
+
+site_name = "AgtMLS"
+site_title = "AgtMLS: Content-Addressed Registry for Verified Agent Skills"
+site_description = "Zero-dependency, content-addressed registry and CLI for verifying, auditing, and installing agent skills across Claude Code, Codex, Aider, and Antigravity."
+base_url = "https://agtmls.com"
+language = "en-GB"
+
+content_dir = "content"
+template_dir = "_layouts"
+output_dir = "public"

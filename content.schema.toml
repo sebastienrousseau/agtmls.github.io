@@ -1,0 +1,23 @@
+[[schemas]]
+name = "page"
+
+[[schemas.fields]]
+name = "title"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "description"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "category"
+type = "enum(welcome,product,docs,architecture,ecosystem,security,community,governance,system)"
+required = true
+
+[[schemas.fields]]
+name = "order"
+type = "integer"
+required = false
+default = "99"

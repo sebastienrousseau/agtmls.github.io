@@ -1,0 +1,5 @@
+Contact: https://github.com/sebastienrousseau/agtmls/security/advisories
+Expires: 2027-12-25T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://agtmls.com/.well-known/security.txt
+Policy: https://agtmls.com/security/
