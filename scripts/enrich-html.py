@@ -15,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1] / "public"
 BASE = "https://agtmls.com"
 OG_IMAGE = "https://cloudcdn.pro/agtmls/v1/logos/agtmls.png"
+AHREFS_VERIFICATION = "0a998a11411ebabe6b35b8eee67471f9232bdd87b270e18000ed67d3b52befe6"
 NOW_UTC = datetime.now(timezone.utc)
 MODIFIED_DATE = NOW_UTC.strftime("%Y-%m-%d")
 MODIFIED_ISO = NOW_UTC.strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -237,6 +238,8 @@ def main() -> None:
         page_title = clean_text(m_title.group(1)) if m_title else "AgtMLS"
 
         text = inject_meta(text, "og:url", url)
+        if seg == ".":
+            text = inject_meta(text, "ahrefs-site-verification", AHREFS_VERIFICATION)
         text = ensure_meta(text, "og:image", OG_IMAGE)
         text = ensure_meta(text, "og:image:width", "512")
         text = ensure_meta(text, "og:image:height", "512")
