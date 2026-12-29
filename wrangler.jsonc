@@ -3,7 +3,7 @@
 // Serves public/ from Cloudflare Workers static assets.
 // Top-level deploys preview to workers.dev; env.production binds agtmls.com/*.
 {
-  "name": "agtmls-preview",
+  "name": "agtmls-site-preview",
   "compatibility_date": "2026-11-30",
   "main": "worker/notFound.js",
   "assets": {
@@ -18,7 +18,7 @@
   "preview_urls": false,
   "env": {
     "production": {
-      "name": "agtmls",
+      "name": "agtmls-site",
       "workers_dev": false,
       "routes": [
         { "pattern": "agtmls.com/*", "zone_name": "agtmls.com" }
