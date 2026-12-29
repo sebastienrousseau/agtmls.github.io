@@ -23,7 +23,7 @@ make serve
 - `content/`: Markdown pages compiled by `ssg`.
 - `local-assets/`: `manifest.json`, `security.txt`, and IndexNow verification key.
 - `scripts/`: Stdlib-only build, SEO enrichment, sitemap, `llms.txt`, pruning, and verification scripts.
-- `worker/notFound.js` & `wrangler.jsonc`: Cloudflare Workers static-assets deployment (`agtmls-preview` and production `agtmls.com/*`).
+- `worker/notFound.js` & `wrangler.jsonc`: Cloudflare Workers static-assets deployment (`agtmls-site-preview` and production `agtmls.com/*`).
 - `docs/WEBSITE-RUNBOOK.md`: Per-site checklist per `WEBSITE-STANDARD.md`.
 
 ## License

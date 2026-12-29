@@ -7,6 +7,9 @@ Domain: agtmls.com · Repository: sebastienrousseau/agtmls.github.io · Worker: 
 Last verified: 2026-12-26
 
 ## 1. Hosting and deploy
+- [x] Workers named by product and type
+  (2026-12-29: `agtmls` is now `agtmls-site` and `agtmls-preview` is now
+  `agtmls-site-preview`; earlier entries use the old names.)
 - [x] wrangler config: preview (`agtmls-preview`) and `env.production` (`agtmls`), route `agtmls.com/*`
 - [x] `not_found_handling: "404-page"`; `html_handling: "auto-trailing-slash"`; `worker/notFound.js` for `/404`
 - [x] Deploy workflow: preview on `feat/**`, production from `main`, dry-run on pull requests
